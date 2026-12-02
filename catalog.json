@@ -1,0 +1,9 @@
+{
+  "indicator_types": {
+    "количественный": { "min": 0, "max": null },
+    "качественный": { "min": 1, "max": 5 }
+  },
+  "units": ["шт", "набор", "чел", "кг", "балл", "семья"],
+  "deviation_threshold": 0.3,
+  "claim_tolerance": 0.05
+}
